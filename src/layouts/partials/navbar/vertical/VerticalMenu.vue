@@ -27,7 +27,7 @@ import MenuItemWithChildren from "@/layouts/partials/navbar/vertical/MenuItemWit
 import MenuItem from "@/layouts/partials/navbar/horizontal/MenuItem.vue";
 
 import {onMounted, ref} from "vue";
-import {useBrowserLocation} from "@vueuse/core/index";
+import {useBrowserLocation} from "@vueuse/core";
 
 import {findAllParent, findMenuItem, getMenuItemFromURL} from "@/helpers/menu";
 import {type MenuItemType} from "@/types/menu";

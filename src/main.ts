@@ -6,8 +6,6 @@ import VueApexCharts from 'vue3-apexcharts';
 import App from './App.vue'
 import router from './router'
 
-import 'vue-slider-component/theme/default.css'
-
 import 'preline'
 import 'simplebar'
 

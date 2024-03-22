@@ -36,10 +36,10 @@ const getMenuItemFromURL = (items: MenuItemType | MenuItemType[], url: string): 
             if (foundItem) return foundItem
         }
     } else {
-        if (items.url == url) return items
+        if (items.name == url) return items
         if (items.children != null) {
             for (const item of items.children) {
-                if (item.url == url) return item
+                if (item.name == url) return item
             }
         }
     }

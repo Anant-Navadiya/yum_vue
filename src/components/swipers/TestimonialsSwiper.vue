@@ -76,7 +76,7 @@
 </template>
 
 <script lang="ts" setup>
-import {PropType, ref} from "vue";
+import {type PropType, ref} from "vue";
 
 import type {Swiper as SwiperType} from 'swiper'
 import {Swiper, SwiperSlide} from "swiper/vue";
@@ -95,7 +95,7 @@ defineProps({
 
 const thumbsSwiper = ref<SwiperType | null>(null)
 
-const setThumbsSwiper = (swiper) => {
+const setThumbsSwiper = (swiper:SwiperType) => {
   return thumbsSwiper.value = swiper
 }
 </script>

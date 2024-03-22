@@ -196,7 +196,7 @@
               <label class="block text-sm font-medium text-default-900 mb-2" for="bankName">Bank Name</label>
               <input id="bankName" v-model="bankDetails.bankName"
                      class="block w-full bg-transparent rounded-full py-2.5 px-4 border border-default-200 focus:ring-transparent focus:border-default-200 dark:bg-default-50"
-                     type="text" placeholder="Enter Your Bank Name" value="National Bank of Canada">
+                     type="text" placeholder="Enter Your Bank Name">
             </div>
 
             <div>

@@ -3,7 +3,7 @@
                class="overflow-hidden rounded-lg border border-default-200 p-4 transition-all duration-300 hover:border-primary">
     <div class="relative divide-y divide-default-200 overflow-hidden rounded-lg">
       <div class="mx-auto mb-4">
-        <img :src="images" width="204px" height="159px" class="h-full w-full" alt={name}/>
+        <img :src="images[0]" width="204px" height="159px" class="h-full w-full" alt={name}/>
       </div>
       <div class="pt-2">
         <h4 class="mb-2 line-clamp-1 text-xl font-semibold text-default-800">{{ name }}</h4>

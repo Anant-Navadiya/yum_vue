@@ -63,7 +63,7 @@
 
                 <div v-else class="whitespace-nowrap px-6 py-4 text-sm font-medium text-default-500">
                   {{
-                    row.category ? row[column.key] : row.category.name
+                    row.category ? row[column.key] : row.category
                   }}
                 </div>
               </td>
@@ -99,7 +99,7 @@ import type{AdminDishType} from "@/types/other";
 import { EyeIcon, PencilIcon, Trash2Icon } from "lucide-vue-next";
 
 type DataTableProps = {
-  category_id: DishType['category_id']
+  categoryId: DishType['categoryId']
   images: DishType['images']
   category?: {
     name: CategoryType['name']

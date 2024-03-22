@@ -1,5 +1,6 @@
-import type {DishType, IdType} from "@/types/food";
-import type {Icon} from "lucide-vue-next";
+import type { DishType, IdType } from "@/types/food";
+import type { Icon } from "lucide-vue-next";
+import type { RouteParamsRaw } from "vue-router";
 
 export type LanguageType = {
     image: string
@@ -66,7 +67,7 @@ export type DropdownOptionsType = {
     icon: Icon
     name: string;
     route: string;
-    params?: Object;
+    params?: RouteParamsRaw;
 }
 
 export type UserDropdownType = {

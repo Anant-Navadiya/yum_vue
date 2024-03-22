@@ -32,7 +32,7 @@
           </div>
         </div>
 
-        <PriceFilter/>
+        <!-- <PriceFilter/> -->
 
         <div>
           <button

@@ -20,7 +20,7 @@
 <script lang="ts" setup>
 
 import {Pencil} from "lucide-vue-next";
-import {PropType} from "vue";
+import type {PropType} from "vue";
 import type {DishType} from "@/types/food";
 
 defineProps({

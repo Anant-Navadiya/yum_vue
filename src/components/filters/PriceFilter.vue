@@ -16,7 +16,7 @@
     <div class="hs-collapse open w-full overflow-hidden transition-[height] duration-300" id="price_range">
       <div class="relative mb-6 flex flex-col space-y-5">
         <div class="space-y-2 pt-4">
-         <VueSlider v-model="value"  />
+         <!-- <VueSlider v-model="value"  /> -->
         </div>
       </div>
     </div>
@@ -25,7 +25,6 @@
 
 <script lang="ts" setup>
 import {reactive, ref} from "vue";
-import VueSlider from 'vue-slider-component'
 
 import {useFilterContext} from "@/stores/filter-context";
 import {usePriceRange} from "@/helpers/hooks";

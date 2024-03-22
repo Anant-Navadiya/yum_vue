@@ -400,7 +400,7 @@ const chartOptions = {
       theme: 'dark',
       shared: true,
       y: [{
-        formatter: function (y) {
+        formatter: function (y:number) {
           if (typeof y !== "undefined") {
             return y.toFixed(0);
           }
@@ -408,7 +408,7 @@ const chartOptions = {
         },
       },
         {
-          formatter: function (y) {
+          formatter: function (y:number) {
             if (typeof y !== "undefined") {
               return "$" + y.toFixed(2) + "k";
             }
@@ -416,7 +416,7 @@ const chartOptions = {
           },
         },
         {
-          formatter: function (y) {
+          formatter: function (y:number) {
             if (typeof y !== "undefined") {
               return y.toFixed(0) + " Sales";
             }

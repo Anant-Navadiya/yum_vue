@@ -41,7 +41,7 @@
 import {Swiper, SwiperSlide} from "swiper/vue";
 import {Navigation, Thumbs, Controller,FreeMode} from "swiper/modules";
 import type {Swiper as SwiperType} from "swiper/types";
-import {PropType, ref} from "vue";
+import {type PropType, ref} from "vue";
 
 import burritoBowl2Img from '@/assets/images/dishes/burrito-bowl-2.png'
 import burritoBowl3Img from '@/assets/images/dishes/burrito-bowl-3.png'
