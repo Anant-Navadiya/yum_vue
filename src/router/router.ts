@@ -1,14 +1,14 @@
 import { useRoute } from 'vue-router';
 const route = useRoute();
 
-    const authRoutes = [
+const authRoutes = [
     {
         path: '/login',
         name: 'auth.login',
         meta: {
             title: ' Login | Yum - Multipurpose Food Tailwind CSS Template '
         },
-        component: import('@/views/auth/login/index.vue'),
+        component: () => import('@/views/auth/login/index.vue'),
     },
     {
         path: '/register',
@@ -16,7 +16,7 @@ const route = useRoute();
         meta: {
             title: ' Register | Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/auth/register/index.vue'),
+        component: () => import('@/views/auth/register/index.vue'),
     },
     {
         path: '/logout',
@@ -24,7 +24,7 @@ const route = useRoute();
         meta: {
             title: ' Logout | Yum - Multipurpose Food Tailwind CSS Template '
         },
-        component: import('@/views/auth/logout/index.vue'),
+        component: () => import('@/views/auth/logout/index.vue'),
     },
     {
         path: '/forgot-password',
@@ -32,7 +32,7 @@ const route = useRoute();
         meta: {
             title: ' Recover password | Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/auth/forgot-password/index.vue'),
+        component: () => import('@/views/auth/forgot-password/index.vue'),
     },
     {
         path: '/reset-password',
@@ -40,7 +40,7 @@ const route = useRoute();
         meta: {
             title: ' Reset password | Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/auth/reset-password/index.vue'),
+        component: () => import('@/views/auth/reset-password/index.vue'),
     },
 ]
 
@@ -52,7 +52,7 @@ const landingRoutes = [
         meta: {
             title: 'Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/index.vue'),
+        component: () => import('@/views/index.vue'),
     },
 ];
 
@@ -148,11 +148,11 @@ const adminRoutes = [
     {
         path: '/admin/dashboard',
         name: 'admin.dashboard',
-        meta: { 
+        meta: {
             authRequired: true,
             title: ' Dashboard | Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/admin/dashboard/index.vue')
+        component: () => import('@/views/admin/dashboard/index.vue')
     },
     {
         path: '/admin/manage',
@@ -161,7 +161,7 @@ const adminRoutes = [
             authRequired: true,
             title: ' Manage | Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/admin/manage/index.vue')
+        component: () => import('@/views/admin/manage/index.vue')
     },
 
     {
@@ -175,7 +175,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Admin - Orders'
                 },
-                component: import('@/views/admin/orders/index.vue')
+                component: () => import('@/views/admin/orders/index.vue')
             },
             {
                 path: '/admin/orders/:id',
@@ -183,7 +183,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Admin '
                 },
-                component: import('@/views/admin/orders/show/index.vue')
+                component: () => import('@/views/admin/orders/show/index.vue')
             },
         ]
     },
@@ -198,7 +198,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Customers'
                 },
-                component: import('@/views/admin/customers/index.vue')
+                component: () => import('@/views/admin/customers/index.vue')
             },
             {
                 path: '/admin/customers/:id',
@@ -206,7 +206,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Customers - Show'
                 },
-                component: import('@/views/admin/customers/show/index.vue')
+                component: () => import('@/views/admin/customers/show/index.vue')
             },
             {
                 path: '/admin/customers/create',
@@ -214,7 +214,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Customers - Create'
                 },
-                component: import('@/views/admin/customers/create/index.vue')
+                component: () => import('@/views/admin/customers/create/index.vue')
             },
             {
                 path: '/admin/customers/:id/edit',
@@ -222,7 +222,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Customers - Edit'
                 },
-                component: import('@/views/admin/customers/edit/index.vue')
+                component: () => import('@/views/admin/customers/edit/index.vue')
             },
         ]
     },
@@ -238,7 +238,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Restaurants List | Yum - Multipurpose Food Tailwind CSS Template '
                 },
-                component: import('@/views/admin/restaurants/index.vue')
+                component: () => import('@/views/admin/restaurants/index.vue')
             },
             {
                 path: '/admin/restaurants/:id',
@@ -246,7 +246,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Restaurant'
                 },
-                component: import('@/views/admin/restaurants/show/index.vue')
+                component: () => import('@/views/admin/restaurants/show/index.vue')
             },
             {
                 path: '/admin/restaurants/create',
@@ -254,7 +254,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Restaurant - Create'
                 },
-                component: import('@/views/admin/restaurants/create/index.vue')
+                component: () => import('@/views/admin/restaurants/create/index.vue')
             },
             {
                 path: '/admin/restaurants/:id/edit',
@@ -262,7 +262,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Restaurant - Edit'
                 },
-                component: import('@/views/admin/restaurants/edit/index.vue')
+                component: () => import('@/views/admin/restaurants/edit/index.vue')
             },
         ]
     },
@@ -278,7 +278,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Dishes'
                 },
-                component: import('@/views/admin/dishes/index.vue')
+                component: () => import('@/views/admin/dishes/index.vue')
             },
             {
                 path: '/admin/dishes/:id',
@@ -294,7 +294,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Dishes Create'
                 },
-                component: import('@/views/admin/dishes/create/index.vue')
+                component: () => import('@/views/admin/dishes/create/index.vue')
             },
             {
                 path: '/admin/dishes/:id/edit',
@@ -302,7 +302,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Dishes '
                 },
-                component: import('@/views/admin/dishes/edit/index.vue')
+                component: () => import('@/views/admin/dishes/edit/index.vue')
             },
         ]
     },
@@ -317,7 +317,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Seller'
                 },
-                component: import('@/views/admin/sellers/index.vue')
+                component: () => import('@/views/admin/sellers/index.vue')
             },
             {
                 path: '/admin/sellers/:id',
@@ -325,13 +325,13 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Seller '
                 },
-                component: import('@/views/admin/sellers/show/index.vue')
+                component: () => import('@/views/admin/sellers/show/index.vue')
             },
             {
                 path: '/admin/sellers/create',
                 name: 'admin.sellers.create',
                 meta: { title: 'Yum | Seller - Create' },
-                component: import('@/views/admin/sellers/create/index.vue')
+                component: () => import('@/views/admin/sellers/create/index.vue')
             },
             {
                 path: '/admin/sellers/:id/edit',
@@ -339,7 +339,7 @@ const adminRoutes = [
                 meta: {
                     title: 'Yum | Seller'
                 },
-                component: import('@/views/admin/sellers/edit/index.vue')
+                component: () => import('@/views/admin/sellers/edit/index.vue')
             },
         ]
     },
@@ -351,7 +351,7 @@ const adminRoutes = [
             authRequired: true,
             title: ' Wallet | Yum - Multipurpose Food Tailwind CSS Template'
         },
-        component: import('@/views/admin/wallet/index.vue')
+        component: () => import('@/views/admin/wallet/index.vue')
     },
 
     {
@@ -361,7 +361,7 @@ const adminRoutes = [
             authRequired: true,
             title: 'Yum | Profile'
         },
-        component: import('@/views/admin/profile/index.vue')
+        component: () => import('@/views/admin/profile/index.vue')
     },
 ]
 

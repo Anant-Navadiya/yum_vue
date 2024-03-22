@@ -6,7 +6,6 @@
     "types": ["node"],
     "moduleResolution": "node",
     "noUnusedLocals": false,
-    "strictFunctionTypes": false
   },
   // "include": ["env.d.ts", "src/*/", "src/*/.vue", "src/*/*.vue",  "src/*/.json"],
   "files": [],
