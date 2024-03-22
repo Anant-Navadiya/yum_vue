@@ -1,5 +1,5 @@
 <template>
-  <router-link :to="{name:preview.route,params:{id:preview.params?.id}}" target="_blank">
+  <router-link :to="{name:preview.route,params:{id:preview.params?.id}}">
     <div
         class="relative group  rounded-lg text-center transition-all duration-500 shadow border border-default-100 bg-white hover:-translate-y-1 dark:bg-default-100">
       <div class="p-5">
