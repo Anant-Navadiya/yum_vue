@@ -1,4 +1,4 @@
-import type {IUser, IUserLogin, IUserRegister} from "@/types/user";
+ import type {IUser, IUserLogin, IUserRegister} from "@/types/user";
 import {defineStore} from "pinia";
 import {ref} from 'vue';
 import {useCookies} from "vue3-cookies";

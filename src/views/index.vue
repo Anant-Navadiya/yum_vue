@@ -1,22 +1,24 @@
 <template>
-  <LandingNavbar/>
+  <LandingNavbar />
 
   <section
-      class="lg:pt-24 lg:pb-36 py-6 relative bg-gradient-to-t from-orange-600/20 via-orange-600/5 to-orange-600/0"
-      id="home">
+    class="lg:pt-24 lg:pb-36 py-6 relative bg-gradient-to-t from-orange-600/20 via-orange-600/5 to-orange-600/0"
+    id="home">
     <div class="absolute inset-0 "></div>
     <div class="container relative">
       <div class="grid lg:grid-cols-10 gap-12">
         <div class=" z-10 self-center lg:col-span-4">
           <div class="text-center lg:text-start">
-            <h1 class="lg:text-4xl/normal md:text-3xl/snug text-2xl font-medium capitalize  text-primary-950 dark:text-primary-50">
+            <h1
+              class="lg:text-4xl/normal md:text-3xl/snug text-2xl font-medium capitalize  text-primary-950 dark:text-primary-50">
               Multipurpose <span class="text-primary font-semibold">Food</span> Client & Admin App with Tailwind
             </h1>
 
             <p class="mt-5">Discover the ease of having your preferred dishes delivered straight to your door. 🚪</p>
 
-            <a class="w-auto inline-flex items-center font-semibold gap-2 px-6 py-2.5 rounded-full transition-all duration-300 text-white bg-primary hover:shadow-primary-200/10 hover:shadow-xl mt-10"
-               href="#demo">View
+            <a
+              class="w-auto inline-flex items-center font-semibold gap-2 px-6 py-2.5 rounded-full transition-all duration-300 text-white bg-primary hover:shadow-primary-200/10 hover:shadow-xl mt-10"
+              href="#demo">View
               Demos
               <EyeIcon class="h-5 w-5" :strokeWidth="2"></EyeIcon>
             </a>
@@ -44,7 +46,7 @@
     <div class="container">
       <div class=" mx-auto text-center mb-14">
           <span
-              class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Apps</span>
+            class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Apps</span>
         <h2 class="text-3xl font-semibold text-default-950 mb-2.5">Client & Admin Apps</h2>
         <p class="text-base font-medium text-default-900">
           Empowering Food Business: Seamless Control for Clients, Effortless Management for Admins!
@@ -55,7 +57,7 @@
 
       <div class="grid lg:grid-cols-2 grid-cols-1 gap-8 justify-content-center" data-aos="fade-up"
            data-aos-duration="1000">
-        <LandingDemoCard v-for="(preview,idx) in mainDemosData" :key="idx" :preview="preview"/>
+        <LandingDemoCard v-for="(preview,idx) in mainDemosData" :key="idx" :preview="preview" />
       </div>
     </div>
   </section>
@@ -64,7 +66,7 @@
     <div class="container">
       <div class=" mx-auto text-center mb-14">
           <span
-              class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100 mb-2">User</span>
+            class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100 mb-2">User</span>
         <h2 class="text-3xl font-semibold text-default-950 mb-2.5">Client App</h2>
         <p class="text-base font-medium text-default-900">
           Instant Flavor, Effortless Ordering: Your Culinary Journey Starts Here with Our Food Client Web App!
@@ -73,7 +75,7 @@
 
       <div class="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-8 justify-content-center" data-aos="fade-up"
            data-aos-duration="1000">
-        <LandingDemoCard v-for="(preview,idx) in clientAppDemosData" :key="idx" :preview="preview"/>
+        <LandingDemoCard v-for="(preview,idx) in clientAppDemosData" :key="idx" :preview="preview" />
       </div>
     </div>
   </section>
@@ -82,7 +84,7 @@
     <div class="container">
       <div class=" mx-auto text-center mb-14">
           <span
-              class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Control</span>
+            class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Control</span>
         <h2 class="text-3xl font-semibold text-default-950 mb-2.5">Admin Panel</h2>
         <p class="text-base font-medium text-default-900">
           Effortless Kitchen Management: Elevate Your Culinary Business with Our Admin Web App!
@@ -92,7 +94,7 @@
       <!-- =========== demos Section Start =========== -->
       <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-8 justify-content-center" data-aos="fade-up"
            data-aos-duration="1000">
-        <LandingDemoCard v-for="(preview,idx) in adminPanelDemosData" :key="idx" :preview="preview"/>
+        <LandingDemoCard v-for="(preview,idx) in adminPanelDemosData" :key="idx" :preview="preview" />
       </div>
     </div>
   </section>
@@ -101,7 +103,7 @@
     <div class="container">
       <div class=" mx-auto text-center mb-14">
           <span
-              class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Security</span>
+            class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Security</span>
         <h2 class="text-3xl font-semibold text-default-950 mb-2.5">Auth Pages</h2>
         <p class="text-base font-medium text-default-900">
           Well, of course we would provide Authentication pages, which are just right for your App.
@@ -111,7 +113,7 @@
       <!-- =========== demos Section Start =========== -->
       <div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-8 justify-content-center" data-aos="fade-up"
            data-aos-duration="1000">
-        <LandingDemoCard v-for="(preview,idx) in authDemosData" :key="idx" :preview="preview"/>
+        <LandingDemoCard v-for="(preview,idx) in authDemosData" :key="idx" :preview="preview" />
       </div>
     </div>
   </section>
@@ -120,7 +122,7 @@
     <div class="container">
       <div class=" mx-auto text-center mb-14">
           <span
-              class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Helper</span>
+            class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Helper</span>
         <h2 class="text-3xl font-semibold text-default-950 mb-2.5">Extra Pages</h2>
         <p class="text-base font-medium text-default-900">
           Beyond Taste: Explore Food Varieties with our Extra Pages Web App – Where Culinary Diversity Meets
@@ -131,7 +133,7 @@
       <!-- =========== demos Section Start =========== -->
       <div class="grid lg:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-8 justify-content-center" data-aos="fade-up"
            data-aos-duration="1000">
-        <LandingDemoCard v-for="(preview,idx) in extraDemosData" :key="idx" :preview="preview"/>
+        <LandingDemoCard v-for="(preview,idx) in extraDemosData" :key="idx" :preview="preview" />
       </div>
     </div>
   </section>
@@ -140,12 +142,12 @@
     <div class="container">
       <div class=" mx-auto text-center mb-14">
           <span
-              class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Features</span>
+            class="inline-flex text-base border-x-2 border-x-primary-600 text-primary-700 font-semibold px-2 rounded-full bg-primary-100  mb-2">Features</span>
         <h2 class="text-3xl font-semibold text-default-950 mb-2.5">Awesome Template Features</h2>
       </div>
 
       <div class="grid lg:grid-cols-4 md:grid-cols-2 gap-6">
-        <LandingFeatureCard v-for="(feature,idx) in landingFeaturesData" :key="idx" :feature="feature"/>
+        <LandingFeatureCard v-for="(feature,idx) in landingFeaturesData" :key="idx" :feature="feature" />
       </div>
 
       <p class="text-base text-center mt-6 font-medium text-primary-900">All these sounds yummy, right? Wait until you
@@ -166,8 +168,9 @@
               to showcase your app to millions of people.</p>
           </div>
 
-          <a class="inline-flex items-center gap-2.5 text-white focus:outline-none font-semibold rounded text-sm px-4 py-2 text-center md:me-0  shadow-lg shadow-transparent transition-all duration-500 ease-in-out hover:-translate-y-[2px] bg-primary"
-             href="#">
+          <a
+            class="inline-flex items-center gap-2.5 text-white focus:outline-none font-semibold rounded text-sm px-4 py-2 text-center md:me-0  shadow-lg shadow-transparent transition-all duration-500 ease-in-out hover:-translate-y-[2px] bg-primary"
+            href="#">
             <ShoppingCartIcon class="h-5 w-5" :strokeWidth="2"></ShoppingCartIcon>
             Buy Now
           </a>
@@ -186,20 +189,20 @@
     </div>
   </footer>
 
-  <BackToTop/>
+  <BackToTop />
 </template>
 
 <script lang="ts" setup>
-import LandingNavbar from '@/layouts/partials/LandingNavbar.vue';
-import LandingDemoCard from "@/components/widgets/LandingDemoCard.vue";
-import LandingFeatureCard from "@/components/widgets/LandingFeatureCard.vue";
-import BackToTop from '@/layouts/partials/BackToTop.vue';
+import LandingNavbar from '@/layouts/partials/LandingNavbar.vue'
+import LandingDemoCard from '@/components/widgets/LandingDemoCard.vue'
+import LandingFeatureCard from '@/components/widgets/LandingFeatureCard.vue'
+import BackToTop from '@/layouts/partials/BackToTop.vue'
 
-import {ShoppingCartIcon, EyeIcon} from 'lucide-vue-next';
+import { ShoppingCartIcon, EyeIcon } from 'lucide-vue-next'
 
-import {adminPanelDemosData, authDemosData, frameworksData} from '@/helpers/landing';
-import {logoDarkImg, demo1Img} from '@/helpers/images';
-import {mainDemosData, extraDemosData, clientAppDemosData, landingFeaturesData} from '@/helpers/landing'
+import { adminPanelDemosData, authDemosData, frameworksData } from '@/helpers/landing'
+import { logoDarkImg, demo1Img } from '@/helpers/images'
+import { mainDemosData, extraDemosData, clientAppDemosData, landingFeaturesData } from '@/helpers/landing'
 
-const year = new Date().getFullYear();
+const year = new Date().getFullYear()
 </script>
