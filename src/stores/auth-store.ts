@@ -9,9 +9,9 @@ const {cookies} = useCookies();
 
 const fakeUser: IUser = {
     id: '1',
-    fullName: 'coderthemes',
+    fullName: 'user',
     username: 'useryum',
-    email: 'user@coderthemes.com',
+    email: 'user@demo.com',
     password: 'password',
     role: 'admin',
     token: authSessionKey

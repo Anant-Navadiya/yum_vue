@@ -50,7 +50,7 @@
                 <h4 class="text-lg font-medium text-default-950">Email</h4>
               </a>
               <a class="mb-2 text-sm text-default-500 block">
-                support@coderthemes.com
+               help@mail.com
               </a>
               <a class="text-sm text-default-500 block">
                 helpdemo123@mail.com

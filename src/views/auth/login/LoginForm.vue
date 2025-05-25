@@ -51,7 +51,7 @@ import {useRoute} from "vue-router";
 import {useAuthStore} from "@/stores/auth-store";
 
 const user = reactive<IUserLogin>({
-  email: 'user@coderthemes.com',
+  email: 'user@demo.com',
   password: 'password',
   role: 'admin'
 })

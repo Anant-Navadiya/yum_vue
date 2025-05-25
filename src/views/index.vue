@@ -183,8 +183,8 @@
         {{ year }}
         © Yum.
         Crafted and Coded with <span class="text-red-500">❤️</span> by <a class="text-primary-700"
-                                                                          href="https://coderthemes.com/"
-                                                                          target="_blank">Coderthemes</a>
+                                                                          href="https://anantnavadiya.com/"
+                                                                          target="_blank">Anant Navadiya</a>
       </p>
     </div>
   </footer>
